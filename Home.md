@@ -1,0 +1,1 @@
+Welcome to the WDCC Esports Club Project Wiki! Here, you'll find all the essential information to get you familiar with the Esports Club project, repository & workflows, and some handy developer resources.
